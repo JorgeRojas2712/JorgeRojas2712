@@ -39,10 +39,6 @@ Soy desarrollador Full Stack con más de 6 años de experiencia diseñando y con
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JorgeRojas2712&theme=github" alt="Resumen de actividad en GitHub" width="95%" style="border-radius:16px;" />
 </p>
 
-<p align="center">
-  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=JorgeRojas2712" alt="Gráfica isométrica de contribuciones" width="95%" style="border-radius:16px;" />
-</p>
-
 ## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%232563eb" width="22" height="22" alt="" /> Experiencia y proyectos
 
 <details open>
